@@ -17,7 +17,7 @@ class File extends \RS\Orm\ConfigObject
         return array(
             'name' => t('Unitpay'),
             'description' => t('Приём платежей через Unitpay'),
-            'version' => '1.0.0.0',
+            'version' => '2.0.1.0',
             'author' => 'Unitpay',
         );
     }     
